@@ -62,3 +62,17 @@ li{
     margin: 12px 0px 0px 0px ;
 }
 
+.btn{
+    background-color: rgb(148, 45, 45);
+    color:black;
+    border: none;
+    padding: 12px 10px;
+    border-radius: 14px;
+    transition: 500ms;
+}
+
+.btn:hover{
+    background-color: chocolate;
+    
+}
+
